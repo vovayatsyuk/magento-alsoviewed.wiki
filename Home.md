@@ -5,7 +5,7 @@
 
 ## Usage
 1. [Using backend configuration](usage#configuration)
-2. [Manual configuration](usage#manual)
+2. [Manual usage](usage#manual)
 
 ## Themes integration
 1. [RWD](RWD-theme-integration)
