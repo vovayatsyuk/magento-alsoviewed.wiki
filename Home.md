@@ -8,8 +8,8 @@
 2. [Manual configuration](usage#manual)
 
 ## Themes integration
-1. [RWD](theme-rwd)
-2. [Argento](theme-argento)
+1. [RWD](RWD-theme-integration)
+2. [Argento](Argento-theme-integration)
 
 ## Modules integration
 1. [TM_EasyTabs](module-easytabs)
