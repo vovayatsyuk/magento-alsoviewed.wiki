@@ -1,4 +1,4 @@
-1. Enable alsoviewed block from the backend configuration.
+1. Enable alsoviewed block in product additional information container from backend configuration.
 2. The block should appear below the RWD tabs.
 3. To move block inside of the tabs, you need to add the following
 layout xml update to the `local.xml` file of your theme:
