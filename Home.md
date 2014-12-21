@@ -12,4 +12,4 @@
 2. [Argento](Argento-theme-integration)
 
 ## Modules integration
-1. [TM_EasyTabs](module-easytabs)
+1. [TM_EasyTabs](Easytabs-integration)
