@@ -1,11 +1,11 @@
 ## Installation
-1. [Magento Connect](installation#connect)
-2. [Modman](installation#modman)
-3. [Manual installation](installation#manual)
+1. [Magento Connect](Installation#connect)
+2. [Modman](Installation#modman)
+3. [Manual installation](Installation#manual)
 
 ## Usage
-1. [Using backend configuration](usage#configuration)
-2. [Manual usage](usage#manual)
+1. [Using backend configuration](Usage#configuration)
+2. [Manual usage](Usage#manual)
 
 ## Themes integration
 1. [RWD](RWD-theme-integration)
