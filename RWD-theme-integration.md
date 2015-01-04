@@ -13,7 +13,7 @@ layout xml update to the `local.xml` file of your theme:
         </reference>
         <reference name="alsoviewed.content.wrapper">
             <action method="addToParentGroup"><group>detailed_info</group></action>
-            <action method="setTitle" translate="value"><value>People who viewed this product also viewed</value></action>
+            <action method="setTitle" translate="value"><value>You may also like</value></action>
         </reference>
     </catalog_product_view>
  ```
