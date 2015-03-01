@@ -6,12 +6,12 @@ layout xml update to the `local.xml` file of your theme:
  ```xml
     <catalog_product_view>
         <reference name="product.info.additional">
-            <action method="unsetChild"><name>alsoviewed.content.wrapper</name></action>
+            <action method="unsetChild"><name>alsoviewed.collateral.wrapper</name></action>
         </reference>
         <reference name="product.info">
-            <action method="append"><name>alsoviewed.content.wrapper</name></action>
+            <action method="append"><name>alsoviewed.collateral.wrapper</name></action>
         </reference>
-        <reference name="alsoviewed.content.wrapper">
+        <reference name="alsoviewed.collateral.wrapper">
             <action method="addToParentGroup"><group>detailed_info</group></action>
             <action method="setTitle" translate="value"><value>You may also like</value></action>
         </reference>
