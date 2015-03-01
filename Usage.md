@@ -33,10 +33,10 @@ Sometimes you will need to show the block in custom place. Below you'll find som
  ```xml
     <catalog_product_view>
         <reference name="product.info.additional">
-            <action method="unsetChild"><name>alsoviewed.content.wrapper</name></action>
+            <action method="unsetChild"><name>alsoviewed.collateral.wrapper</name></action>
         </reference>
         <reference name="CUSTOM.BLOCK.NAME">
-            <action method="append"><name>alsoviewed.content.wrapper</name></action>
+            <action method="append"><name>alsoviewed.collateral.wrapper</name></action>
         </reference>
     </catalog_product_view>
  ```
@@ -49,7 +49,7 @@ Sometimes you will need to show the block in custom place. Below you'll find som
         <reference name="CUSTOM.BLOCK.NAME">
             <block type="core/template" name="alsoviewed.custom.wrapper" before="-">
                 <action method="setTemplate">
-                    <template>yavva/alsoviewed/wrapper/content.phtml</template>
+                    <template>yavva/alsoviewed/wrapper/collateral.phtml</template>
                 </action>
                 <block type="alsoviewed/products" name="alsoviewed.list" template="yavva/alsoviewed/products.phtml">
                     <action method="setMode"><mode>grid</mode></action>
