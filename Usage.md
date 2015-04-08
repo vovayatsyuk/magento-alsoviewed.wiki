@@ -13,7 +13,9 @@ one of the following containers:
 Each of the sections has options that allows to configure title, list mode, 
 products count, columns count (in case of grid mode) and image dimensions.
 
-![Configuration](http://mageviewed.com/images/screenshots/configuration.png)
+Perfomance section | Product page settings
+-------------------|----------------------
+![Perfomance section](https://cloud.githubusercontent.com/assets/306080/7052518/bfe5f3ba-de37-11e4-8e25-7509d62bc760.png) | ![Configuration](http://mageviewed.com/images/screenshots/configuration.png)
 
 ## Widget
 Since version 1.1.0 Alsoviewed blocks can be placed in any section of the site with
@@ -26,6 +28,8 @@ You can also configure basis to build recommendations:
 * Current Product (default)
 * Recently Compared Products
 * Shopping Cart products
+
+![widget](https://cloud.githubusercontent.com/assets/306080/7053529/87ad926c-de3e-11e4-846a-bd65507a5c83.png)
 
 ## Manual
 Sometimes you will need to show the block in custom place. Below you'll find some examples.
