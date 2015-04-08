@@ -7,7 +7,8 @@
 **[Usage](Usage)**
 
 1. [Using backend configuration](Usage#configuration)
-2. [Manual usage](Usage#manual)
+2. [Widget](Usage#widget)
+3. [Manual usage](Usage#manual)
 
 **Themes integration**
 
