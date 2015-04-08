@@ -1,24 +1,31 @@
 ## Configuration
 Navigate to the `System > Configuration > Catalog > Also Viewed Products` to 
-see the available options.
+enable Also Viewed block on the product page.
 
 Module configuration provides ability to show Also Viewed Products in
 one of the following containers:
 
 * Left or Right column
-
- Use one of these sections, to show the block in right or left column.
-
 * Product additional information
-
- Use this container, to show block in the main column.
 
 > Please note, that your theme is responsible to output the required container.
 
-Each of the sections has options that allows to configure list mode, 
+Each of the sections has options that allows to configure title, list mode, 
 products count, columns count (in case of grid mode) and image dimensions.
 
-![Configuration](http://magento-alsoviewed.com/images/screenshots/configuration.png)
+![Configuration](http://mageviewed.com/images/screenshots/configuration.png)
+
+## Widget
+Since version 1.1.0 Alsoviewed blocks can be placed in any section of the site with
+Magento widget feature.
+
+Widget allows you to configure title, list mode, products count, columns count 
+(in case of grid mode) and image dimensions.
+
+You can also configure basis to build recommendations:
+* Current Product (default)
+* Recently Compared Products
+* Shopping Cart products
 
 ## Manual
 Sometimes you will need to show the block in custom place. Below you'll find some examples.
