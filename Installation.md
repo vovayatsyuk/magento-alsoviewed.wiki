@@ -1,4 +1,9 @@
 ## Magento Connect
+1. Navigate to `System > Magento Connect > Magento Connect Manager`
+2. Paste the `http://connect20.magentocommerce.com/community/alsoviewed` 
+key and press `Install`
+3. Follow `Magento Connect Manager` instructions
+4. Disable compilation and clear the cache.
 
 ## Modman
 1. Navigate to `System > Configuration > Advanced > Developer > Template Settings`
