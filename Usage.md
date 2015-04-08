@@ -15,7 +15,7 @@ products count, columns count (in case of grid mode) and image dimensions.
 
 Perfomance section | Product page settings
 -------------------|----------------------
-![Perfomance section](https://cloud.githubusercontent.com/assets/306080/7052518/bfe5f3ba-de37-11e4-8e25-7509d62bc760.png) | ![Configuration](http://mageviewed.com/images/screenshots/configuration.png)
+<img alt="Perfomance section" height="500" src="https://cloud.githubusercontent.com/assets/306080/7052518/bfe5f3ba-de37-11e4-8e25-7509d62bc760.png"/> | <img alt="Configuration" height="500" src="http://mageviewed.com/images/screenshots/configuration.png"/>
 
 ## Widget
 Since version 1.1.0 Alsoviewed blocks can be placed in any section of the site with
